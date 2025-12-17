@@ -4,29 +4,15 @@ This is a React application for testing the `barikoiapis` npm package.
 
 ## Quick Start
 
-### 1. Build the Barikoi Package
+### 1. Install Dependencies
 
-```bash
-cd ../barikoi-npm-package
-npm install
-npm run build
-```
-
-### 2. Link the Package
-
-```bash
-# In barikoi-npm-package directory
-npm link
-
-# In this directory (react-barikoi-examples)
-npm link barikoiapis
-```
-
-### 3. Install Dependencies
+The package is already configured to use the `barikoiapis-2.0.0.tgz` file included in this directory.
 
 ```bash
 npm install
 ```
+
+This will automatically install the `barikoiapis` package from the `.tgz` file.
 
 ### 4. Set Up Environment Variables
 
@@ -84,3 +70,5 @@ To add more API examples:
 - **Module not found**: Make sure you've built and linked the package
 - **API key error**: Check your `.env` file and restart the dev server
 - **TypeScript errors**: Ensure the package is built with type definitions
+
+

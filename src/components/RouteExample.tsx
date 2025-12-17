@@ -42,9 +42,9 @@ export const RouteExample = () => {
           }
         },
         {
-          type: 'vh',
+          type: 'gh',
           profile: 'motorcycle',
-          country_code: 'bd'
+          // country_code: 'bd'
         }
       )
 

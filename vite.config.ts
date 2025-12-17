@@ -5,7 +5,18 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   resolve: {
-    // Ensure Vite uses the ESM build for barikoiapis
+    // Ensure Vite can resolve the package
     conditions: ['import', 'module', 'browser', 'default'],
   },
+  optimizeDeps: {
+    include: ['barikoiapis'],
+    esbuildOptions: {
+      // Handle CommonJS dependencies
+      target: 'esnext',
+    },
+  },
+  ssr: {
+    noExternal: ['barikoiapis'],
+  },
 })
+

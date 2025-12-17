@@ -10,9 +10,9 @@
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
   },
   "dependencies": {
+    "barikoiapis": "file:barikoiapis-2.0.0.tgz",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "barikoiapis": "file:../barikoi-npm-package"
+    "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.43",

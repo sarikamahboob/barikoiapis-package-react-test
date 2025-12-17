@@ -35,8 +35,8 @@ export const OptimizeRouteExample = () => {
       const response = await client.optimizeRoute({
         source: source.trim(),
         destination: destination.trim(),
-        profile: profile as 'car' | 'bike' | 'foot',
-        geo_points: waypointList.length > 0 ? waypointList : undefined,
+        profile: profile as 'car' | 'bike' | 'foot', // Note: motorcycle is not valid for optimizeRoute
+        geo_points: waypointList, // Always pass an array (empty if no waypoints)
       })
 
       if (response.data?.paths && response.data.paths.length > 0) {
@@ -107,6 +107,7 @@ export const OptimizeRouteExample = () => {
             <option value="car">Car</option>
             <option value="bike">Bike</option>
             <option value="foot">Foot</option>
+            <option value="motorcycle">Motorcycle</option>
           </select>
         </div>
 

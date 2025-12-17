@@ -34,7 +34,7 @@ export const RouteOverviewExample = () => {
       const coordinates = `${startLonNum},${startLatNum};${endLonNum},${endLatNum}`
 
       const response = await client.routeOverview(coordinates, {
-        profile: profile as 'car' | 'foot',
+        // profile: profile as 'car' | 'foot',
         geometries: geometries as 'polyline' | 'polyline6' | 'geojson',
       })
 
@@ -115,6 +115,8 @@ export const RouteOverviewExample = () => {
             >
               <option value="car">Car</option>
               <option value="foot">Foot</option>
+              <option value="motorcycle">Motorcycle</option>
+              <option value="bike">Bike</option>
             </select>
           </div>
           <div style={{ flex: 1 }}>

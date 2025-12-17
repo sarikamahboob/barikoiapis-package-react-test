@@ -17,7 +17,7 @@ export const AutocompleteExample = () => {
     try {
       const response = await client.autocomplete({
         q: query,
-        country_code: 'bd'
+        bangla: true
       })
 
       if (response.data?.places) {

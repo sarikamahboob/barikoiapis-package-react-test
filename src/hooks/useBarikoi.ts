@@ -1,5 +1,6 @@
+import { BarikoiClient, createBarikoiClient } from 'barikoiapis'
 import { useEffect, useState } from 'react'
-import { createBarikoiClient, BarikoiClient } from 'barikoiapis'
+
 
 export const useBarikoi = () => {
   const [client, setClient] = useState<BarikoiClient | null>(null)
@@ -18,7 +19,8 @@ export const useBarikoi = () => {
     try {
       const barikoiClient = createBarikoiClient({
         apiKey: apiKey,
-        baseUrl: 'https://barikoi.xyz'
+        baseUrl: 'https://barikoi.xyz',
+        timeout: 5000
       })
       setClient(barikoiClient)
     } catch (err) {
